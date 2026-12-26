@@ -1,1 +1,3 @@
 amr.txt
+
+hellow amr how are you
